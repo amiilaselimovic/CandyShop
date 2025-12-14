@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Candy Shop</title>
+	<link rel="icon" type="image/png" href="slike/logo_icon.png"/>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="slike/logo_icon.png" alt="Logo image">
+                    <h2>Candy<span>Shop</span></h2>
+                </div>
+
+                <div class="main-menu">
+                    <ul>
+                        <li><a href="index.html">Početna</a></li>
+                        <li><a href="proizvodi.html" class="active">Proizvodi</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.facebook.com/?locale=hr_HR"><img src="slike/facebook_icon.svg" alt="Facebook icon" /></a>
+                    <a href="https://www.instagram.com/"><img src="slike/instagram_icon.svg" alt="Instagram icon" /></a>
+                </div>
+            </div>
+        </nav>
+    </header> 
+
+    <div class="main-products-container">
+        
+        <div class="products-container">
+            <div class="products-section">
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product1.jpg"  alt="Chupa Chups"> </div>
+                    <h2 class="novi-proizvod">Chupa Chups</h2>
+                    <p class="opisproizvoda">Chupa Chups lizalice dolaze u širokom spektru ukusnih okusa, uključujući klasične favorite poput jagode, naranče, limuna, višnje i jabuke, kao i jedinstvene kombinacije poput Cola i Creamy. </p>
+                    <h4 class="cijena">Cijena: 1KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product2.jpg"  alt="Milka Oreo Box"> </div>
+                    <h2 class="novi-proizvod">Milka Oreo Box</h2>
+                    <p class="opisproizvoda">Milka Tender Moments OREO Tender alpska mliječna čokolada spojena je s hrskavim OREO keksom. Isprobajte i podijelite sada!</p>
+                    <h4 class="cijena">Cijena: 5.65KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product3.jpg"  alt="KitKat"> </div>
+                    <h2 class="novi-proizvod">KitKat</h2>
+                    <p class="opisproizvoda">Uživajte u neodoljivom okusu i jedinstvenom iskustvu svakog zalogaja s KitKat čokoladicom. Ova ikona među slatkišima nudi savršen spoj hrskavog vafla i bogate čokolade.</p>
+                    <h4 class="cijena">Cijena: 2.95KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product4.jpg"  alt="Milky Way"> </div>
+                    <h2 class="novi-proizvod">Milky Way</h2>
+                    <p class="opisproizvoda">Mliječna čokolada s nježno izmiješanim bijelim nugatom, idealna kao mala grickalica ili za dijeljenje s obitelji i prijateljima.</p>
+                    <h4 class="cijena">Cijena: 4.95KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product5.jpg"  alt="Raffaello"></div>
+                    <h2 class="novi-proizvod">Raffaello</h2>
+                    <p class="opisproizvoda">Raffaello praline su prepoznatljive po svom nježnom, ali intenzivnom okusu kokosa. Kokosovo brašno nježno prekriva svaku pralinu, stvarajući lagani i hrskavi vanjski sloj.</p>
+                    <h4 class="cijena">Cijena: 6.65KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product6.jpg"  alt="Gumene bombone"></div>
+                    <h2 class="novi-proizvod">Gumene bombone</h2>
+                    <p class="opisproizvoda">Gumene bombone u obliku kriške lubenice sadrži aromu lubenice. Jako mekane i ukusne, pravljene sa goveđim želatinom.</p>
+                    <h4 class="cijena">Cijena: 1.80KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                <div class="products-box">
+                    <div class="products-img"><img src="slike/product7.jpg"  alt="Lindor čokolada"></div>
+                    <h2 class="novi-proizvod">Lindor čokolada</h2>
+                    <p class="opisproizvoda">Čarolija ukusa u samo jednoj kuglici. Kuglice ispunjene čokoladom sa svih strana. Dostupne sa raznim punjenjima.</p>
+                    <h4 class="cijena">Cijena: 8.20KM</h4>
+                    <button onclick="openAlert()"class="button-products">Kupi</button>
+                </div>
+                
+            </div>
+        </div>
+
+    <div class="products-container">
+        <div class="products-section">
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product8.jpg"  alt="Kinder Bueno"> </div>
+                <h2 class="novi-proizvod">Kinder Bueno</h2>
+                <p class="opisproizvoda">Kinder Bueno je delikatan čokoladni prutić neodoljivog okusa. Svaki komadić koji se topi u ustima nudi okus kremastog lješnjaka, čokolade i hrskavog vafla u kojima ćete uživati.</p>
+                <h4 class="cijena">Cijena: 1.80KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product9.jpg"  alt="Najlepše želje"> </div>
+                <h2 class="novi-proizvod">Najlepše želje</h2>
+                <p class="opisproizvoda">Kada želiš da uživaš u pravom ukusu čokolade, znaš šta ti je činiti. Načni Najlepše želje i pokreni uživanje punim srcem!</p>
+                <h4 class="cijena">Cijena: 1.50KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product10.jpg"  alt="Snickers"> </div>
+                <h2 class="novi-proizvod">Snickers</h2>
+                <p class="opisproizvoda">Snickers čokoladne pločice pune prženog kikirikija, nugata, karamele i mliječne čokolade, rješava vašu glad tako da možete podnijeti stvari koje uopće nisu povezane s glađu.</p>
+                <h4 class="cijena">Cijena: 2.20KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product11.jpg"  alt="Toblerone"> </div>
+                <h2 class="novi-proizvod">Toblerone</h2>
+                <p class="opisproizvoda">Toblerone je jedinstvena kombinacija mliječne čokolade, meda i hrskavih badema. Ovaj spoj stvara savršen balans slatkog i hrskavog, pružajući nezaboravno iskustvo okusa.</p>
+                <h4 class="cijena">Cijena: 3.15KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product12.jpg"  alt="Ferraro Rocher"> </div>
+                <h2 class="novi-proizvod">Ferraro Rocher</h2>
+                <p class="opisproizvoda">Otvorite zlatni omot i otkrijte ukusnu kombinaciju tekstura i okusa. Najfiniji lješnjaci, umočeni u glatki čokoladni nadjev i okruženi hrskavim oblatnama i komadićima lješnjaka.</p>
+                <h4 class="cijena">Cijena: 8.95KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product13.jpg"  alt="SOUR PATCH KIDS"> </div>
+                <h2 class="novi-proizvod">SOUR PATCH KIDS</h2>
+                <p class="opisproizvoda">Vatreni bomboni su kisele, a zatim slatke poslastice pune nestašluka s pikantnim prizvukom! Mekani, za žvakanje i zabavni, ovi bomboni dolaze u voćnim okusima i stvaraju vatreni, zapanjujući osjećaj.</p>
+                <h4 class="cijena">Cijena: 4.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product14.jpg"  alt="HARIBO"> </div>
+                <h2 class="novi-proizvod">HARIBO</h2>
+                <p class="opisproizvoda">Haribo se ponosi korištenjem visokokvalitetnih sastojaka u svojim proizvodima. Naši Goldbears gumeni bomboni su bez glutena, što ih čini pogodnima za širok spektar ljubitelja slatkiša.</p>
+                <h4 class="cijena">Cijena: 3.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="products-container">
+        <div class="products-section">
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product15.jpg" alt="Skittles"> </div>
+                <h2 class="novi-proizvod">Skittles</h2>
+                <p class="opisproizvoda"> Ovi slatkiši su postali globalni fenomen zahvaljujući svojim intenzivnim voćnim okusima i živopisnim bojama. Svaka vrećica donosi duginu magiju, nudeći vam iskustvo koje ćete dugo pamtiti.</p>
+                <h4 class="cijena">Cijena: 2.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product16.jpg" alt="Hershey's"> </div>
+                <h2 class="novi-proizvod">Hershey's</h2>
+                <p class="opisproizvoda">Klasični okus koji volite. Svaka pločica izrađena je od najfinijih sastojaka, pružajući vam bogat, kremast i neodoljiv okus. </p>
+                <h4 class="cijena">Cijena: 5.55KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product17.jpg"  alt="Milka Bubbly"> </div>
+                <h2 class="novi-proizvod">Milka Bubbly</h2>
+                <p class="opisproizvoda">Milka Bubbly čokolada je jedinstvena po svojoj prozračnoj strukturi koja se topi u ustima. Svaki zalogaj donosi neodoljivu lakoću koja vas poziva da uživate u još jednom komadiću. </p>
+                <h4 class="cijena">Cijena: 2.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product18.webp"  alt="Kisele bombone"> </div>
+                <h2 class="novi-proizvod">Kisele bombone</h2>
+                <p class="opisproizvoda">Razni okusi: jabuka, jagoda, trešnja, višnja, limun i mnogi drugi. Razni zanimljivi okusi i razni oblici sa intenzivnim aromama za užitak.</p>
+                <h4 class="cijena">Cijena: 1.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product19.jpg"  alt="Schoko-Bons"> </div>
+                <h2 class="novi-proizvod">Schoko-Bons</h2>
+                <p class="opisproizvoda">Otkrijte čaroliju Kinder Schoko-Bons. Ovi mali zalogaji kombiniraju kremastu mliječnu čokoladu i bogatstvo lješnjaka, stvarajući neodoljivu kombinaciju okusa i tekstura. </p>
+                <h4 class="cijena">Cijena: 5.65KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product20.jpg"  alt="Twix Cookie Dough"> </div>
+                <h2 class="novi-proizvod">Twix Cookie Dough</h2>
+                <p class="opisproizvoda">Twix Cookie Dough sadrži sloj mekanog i kremastog tijesta za kolačiće koje se topi u ustima. Ovaj sloj dodaje bogatstvo i autentičan okus domaćih kolačića, čineći Twix još posebnijim i ukusnijim.</p>
+                <h4 class="cijena">Cijena: 2.25KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+            <div class="products-box">
+                <div class="products-img"><img src="slike/product21.jpg"  alt="OREO"> </div>
+                <h2 class="novi-proizvod">OREO</h2>
+                <p class="opisproizvoda">Srce svakog Oreo keksa čini kremasti vanilin nadjev koji se topi u ustima. Njegova slatkoća savršeno se nadopunjuje s bogatim čokoladnim okusom keksića, stvarajući skladan i neodoljiv okus.</p>
+                <h4 class="cijena">Cijena: 2.95KM</h4>
+                <button onclick="openAlert()"class="button-products">Kupi</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="logo-line">
+        <div class="line-img"> <a href="https://www.kinder.com/hr/hr/" ><img src="slike/kinder_logo.svg" alt="Kinder logo"></a></div>
+        <div class="line-img"> <a href="https://www.milka.hr/" ><img src="slike/milka_logo.png" alt="Kinder logo"></a> </div>
+        <div class="line-img"> <a href="https://www.nestle.hr/brands/cokoladeibomboni/kit-kat" ><img src="slike/Kit-Kat_logo.png" alt="Kinder logo"></a> </div>
+        <div class="line-img"> <a href="https://sourpatchkids.com/" ><img src="slike/sour_patch_logo.png" alt="Sour Patch Kids"></a></div>
+        <div class="line-img"> <a href="https://www.chupachups.com/" ><img src="slike/chupa_logo.svg" alt="Chuopa Chups"></a></div>
+    </div>
+
+</div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Candy Shop</h3>
+                <ul>
+                    <li>
+                        <p>Online Candy Shop Tuzla</p>
+                    </li>
+                    <li>
+                        <p>Franjevačka 2, Tuzla 75000</p>
+                    </li>
+                    <li>
+                        <p>Telefon: +387 66 666 666</p>
+                    </li>
+                    <li>
+                        <p>Email: info@candyshop.ba</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Linkovi</h3>
+                <ul>
+                    <li><a href="start.html">Početna</a></li>
+                    <li><a href="proizvodi.html">Proizvodi</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Radno vrijeme</h3>
+                <ul>
+                    <li><span>pon-pet:</span> 09:00-17:00</li>
+                    <li><span>sub:</span> 09:00-14:00</li>
+                    <li><span>ned:</span> ZATVORENO</li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Follow us</h3>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/?locale=hr_HR"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook--v1.png" alt="Facebook" width="16"></a>
+                    <a href="https://www.instagram.com/"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram--v1.png" alt="Instagram" width="16"></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 candyshop.ba | <p> Design by</p> | <p> Adna Selimović</p> | <p> Amila Selimović</p> | <p> Amina Šećerović</p> | <p> Salih Šehić</p>
+            </div>
+        </div> 
+    </footer>
+
+</body>
+
+</html>
